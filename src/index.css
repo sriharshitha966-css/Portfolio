@@ -1,0 +1,6 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* optional resets/vars; v4 lets you put custom theme or layer rules here */
+:root { color-scheme: light dark; }
+html, body, #root { height: 100%; }
